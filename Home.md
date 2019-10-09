@@ -1,1 +1,1 @@
-Welcome to the hydrowiki wiki!
+Welcome to the hydrowiki!
