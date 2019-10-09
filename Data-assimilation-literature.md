@@ -3,6 +3,8 @@
 ### [Shastry and Durand 2019](https://doi.org/10.3389/feart.2018.00243)
 Reduce uncertainties in DEM data using a particle batch smoother method.  Applied to the [[lisflood-fp]] [[Buscot test case]] using synthetic DEM uncertainties.
 
+### [Ziliani et al. 2019](https://doi.org/10.1016/j.jhydrol.2019.123924)
+
 ### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y)
 Review of remote sensing and data assimilation methods.
 
