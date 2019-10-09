@@ -1,0 +1,21 @@
+### [Shastry and Durand 2019](https://doi.org/10.3389/feart.2018.00243)
+Reduce uncertainties in DEM data using a particle batch smoother method.  Applied to the [[lisflood-fp]] [[Buscot test case]] using synthetic DEM uncertainties.
+
+### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y)
+Review of remote sensing and data assimilation methods.
+
+### [Mason et al. 2016](https://doi.org/10.1016/j.rse.2015.11.018)
+Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to reduce TanDEM-X uncertainties.
+
+### [Giustarini et al. 2011](https://doi.org/10.5194/hess-15-2349-2011)
+
+### [Matgen et al. 2010](https://doi.org/10.5194/hess-14-1773-2010)
+
+### [Hostache et al. 2009](https://doi.org/10.1109/TGRS.2008.2008718)
+
+### [Neal et al. 2009](https://doi.org/10.1002/hyp.7518)
+
+### [Durand et al. 2008](https://doi.org/10.1029/2008GL034150)
+Reducing uncertainties in river channel bathymetry using [[lisflood-fp]] and synthetic [[SWOT satellite|Surface water ocean topography satellite]] data.
+
+### [Andreadis et al. 2007](https://doi.org/10.1029/2007GL029721)
