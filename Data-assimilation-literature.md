@@ -5,6 +5,9 @@ Reduce uncertainties in DEM data using a particle batch smoother method.  Applie
 
 ### [Ziliani et al. 2019](https://doi.org/10.1016/j.jhydrol.2019.123924)
 
+### [Carrassi et al. 2018](https://doi.org/10.1002/wcc.535)
+Gentle introduction of data assimilation methods for geosciences.
+
 ### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y)
 Review of remote sensing and data assimilation methods.
 
