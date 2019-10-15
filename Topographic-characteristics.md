@@ -12,7 +12,9 @@
 * 2D sonar survey such as [Environment Agency multibeam bathymetry](https://data.gov.uk/dataset/52b3a813-69c6-4b6f-8684-fd0bdc4aa71b/multibeam-bathymetry)
 
 ## Ordnance Survey (UK)
-* vector data of roads, buildings, water features, land surface type
+* MasterMap vector data of roads, buildings, water features, land surface type
+* [MasterMap water network](https://www.ordnancesurvey.co.uk/business-government/products/mastermap-water) 
+includes lengths, gradients, widths of above-ground and underground channels
 * [MasterMap superseded LandLine in 2008](https://digimap.edina.ac.uk/webhelp/os/data_information/os_products/land-line.htm)
 
 ## Hydraulic structures
