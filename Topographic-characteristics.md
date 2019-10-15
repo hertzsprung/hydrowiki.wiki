@@ -3,7 +3,9 @@
 ### Open satellite products
 * SRTM ([Farr et al. 2007](https://doi.org/10.1029/2005RG000183.1))
 * MERIT ([Yamazaki et al. 2017](https://doi.org/10.1002/2017GL072874))
-* Environment Agency lidar survey, due to be completed mid-2020 ([Winter 2018](https://environmentagency.blog.gov.uk/2018/12/07/reaching-new-heights/))
+
+### Open airborne products
+* Environment Agency airborne lidar survey, due to be completed mid-2020 ([Winter 2018](https://environmentagency.blog.gov.uk/2018/12/07/reaching-new-heights/))
 
 ## River channel bathymetry
 * 1D cross sections from ground surveys
