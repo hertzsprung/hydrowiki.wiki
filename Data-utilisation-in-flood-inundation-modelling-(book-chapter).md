@@ -20,4 +20,7 @@ Data can come from:
 * sonar channel bathymetry, which can be merged with floodplain data ([Horritt et al. 2006](https://doi.org/10.1016/j.jhydrol.2006.02.016))
 
 ## Roughness
-* Spatial roughness maps can be derived from satellite data ([Wilson and Atkinson 2007]()), lidar ([Mason et al. 2007](https://doi.org/10.1002/hyp.6343)), or Ordnance Survey  data ([Ozdemir et al. 2013](https://doi.org/10.5194/hess-17-4015-2013)) 
+* Spatial roughness maps can be derived from satellite data ([Wilson and Atkinson 2007](https://doi.org/10.1002/hyp.6584)), lidar ([Mason et al. 2007](https://doi.org/10.1002/hyp.6343)), or Ordnance Survey  data ([Ozdemir et al. 2013](https://doi.org/10.5194/hess-17-4015-2013)) 
+
+## Mesh spacing
+Typically the mesh is coarser than the available data, leading to the need for sub-grid parameterisation, or a porosity treatment of buildings ([Bates 2000](https://doi.org/10.1002/1099-1085(20000815/30)14:11/12%3C2073::AID-HYP55%3E3.0.CO;2-X)).
