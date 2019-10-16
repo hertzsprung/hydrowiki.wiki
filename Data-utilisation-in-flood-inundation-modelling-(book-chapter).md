@@ -24,3 +24,7 @@ Data can come from:
 
 ## Mesh spacing
 Typically the mesh is coarser than the available data, leading to the need for sub-grid parameterisation, or a porosity treatment of buildings ([Bates 2000](https://doi.org/10.1002/1099-1085(20000815/30)14:11/12%3C2073::AID-HYP55%3E3.0.CO;2-X)).
+
+## Observation data from remote sensing
+* SAR observations of flood area have at most ~90% accuracy due to measurement and processing uncertainties
+* Stage observations will be measured directly by SWOT, or can be derived by combining flood area observations with a DTM
