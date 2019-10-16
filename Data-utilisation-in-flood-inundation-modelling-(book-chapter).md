@@ -1,4 +1,4 @@
-[Mason et al. 2010](https://doi.org/10.1002/9781444324846.ch11) book chapter ([preprint](http://centaur.reading.ac.uk/1648/))
+[Mason et al. 2010](https://doi.org/10.1002/9781444324846.ch11) ([preprint](http://centaur.reading.ac.uk/1648/))
 
 Data requirements:
 1. Model bathymetry, including floodplain DEM and channel bathymetry
