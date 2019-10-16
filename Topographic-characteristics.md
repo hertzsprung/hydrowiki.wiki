@@ -5,7 +5,7 @@
 * MERIT ([Yamazaki et al. 2017](https://doi.org/10.1002/2017GL072874))
 
 ### Open airborne products
-* Environment Agency airborne lidar survey, due to be completed mid-2020 ([Winter 2018](https://environmentagency.blog.gov.uk/2018/12/07/reaching-new-heights/))
+* Environment Agency airborne lidar survey, due to be completed mid-2021 ([Environment Agency](https://environment.maps.arcgis.com/apps/MapJournal/index.html?appid=c6cef6cc642a48838d38e722ea8ccfee)), [15cm RMSE](https://support.environment.data.gov.uk/hc/en-gb/articles/360009249652-What-is-the-vertical-accuracy-of-your-LIDAR-data-)
 
 ## River channel bathymetry
 * 1D cross sections from ground surveys
