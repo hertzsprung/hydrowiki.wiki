@@ -28,3 +28,9 @@ Typically the mesh is coarser than the available data, leading to the need for s
 ## Observation data from remote sensing
 * SAR observations of flood area have at most ~90% accuracy due to measurement and processing uncertainties
 * Stage observations will be measured directly by SWOT, or can be derived by combining flood area observations with a DTM
+
+## Future outlook
+* SAR observations continue to improve, allowing further data assimilation studies
+* Fusion of airborne lidar with terrestrial lidar, Ordnance Survey data
+* Explore trade-offs between grid and sub-grid representation of urban-scale features
+* with DTMs and flood observations improving, gauging river/flood velocities is perhaps the dominant uncertainty
