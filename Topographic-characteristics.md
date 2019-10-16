@@ -5,7 +5,7 @@
 * MERIT ([Yamazaki et al. 2017](https://doi.org/10.1002/2017GL072874))
 
 ### Open airborne products
-* [Environment Agency airborne lidar survey](Environment Agency products)
+* [[Environment Agency airborne lidar survey|Environment Agency products]]
 
 ## River channel bathymetry
 * 1D cross sections from ground surveys
