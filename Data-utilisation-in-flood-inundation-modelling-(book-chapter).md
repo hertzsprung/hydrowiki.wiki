@@ -18,3 +18,6 @@ Data can come from:
 * interferometric SAR
 * lidar
 * sonar channel bathymetry, which can be merged with floodplain data ([Horritt et al. 2006](https://doi.org/10.1016/j.jhydrol.2006.02.016))
+
+## Roughness
+* Spatial roughness maps can be derived from satellite data ([Wilson and Atkinson 2007]()), lidar ([Mason et al. 2003](https://doi.org/10.1002/hyp.1270)), or Ordnance Survey  data ([Ozdemir et al. 2013](https://doi.org/10.5194/hess-17-4015-2013)) 
