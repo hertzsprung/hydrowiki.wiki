@@ -22,6 +22,8 @@ Review of remote sensing and data assimilation methods.
 ### [Mason et al. 2016](https://doi.org/10.1016/j.rse.2015.11.018)
 Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to reduce TanDEM-X uncertainties.
 
+### [Monnier et al. 2016](https://doi.org/10.1016/j.advwatres.2016.07.005)
+
 ### [Giustarini et al. 2011](https://doi.org/10.5194/hess-15-2349-2011)
 
 ### [Matgen et al. 2010](https://doi.org/10.5194/hess-14-1773-2010)
