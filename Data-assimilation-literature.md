@@ -7,6 +7,9 @@ Reduce uncertainties in DEM data using a particle batch smoother method.  Applie
 
 ### [Carrassi et al. 2018](https://doi.org/10.1002/wcc.535)
 Gentle introduction of data assimilation methods for geosciences.
+* Prediction: assimilate past data
+* Filtering: assimilate past and present data, most common type
+* Smoothing: assimilate past, present and future data, used to create a reanalysis
 
 ### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y)
 Review of remote sensing and data assimilation methods.
