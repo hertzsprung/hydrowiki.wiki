@@ -1,9 +1,14 @@
 ### [Jiang et al. 2019](https://doi.org/10.1016/j.rse.2019.03.014)
 
+### [Ziliani et al. 2019](https://doi.org/10.1016/j.jhydrol.2019.123924)
+Ensemble Kalman filter for joint state and parameter estimation.
+
 ### [Shastry and Durand 2019](https://doi.org/10.3389/feart.2018.00243)
 Reduce uncertainties in DEM data using a particle batch smoother method.  Applied to the [[lisflood-fp]] [[Buscot test case]] using synthetic DEM uncertainties.
 
 ### [Ziliani et al. 2019](https://doi.org/10.1016/j.jhydrol.2019.123924)
+
+### [Brisset et al. 2018](https://doi.org/10.1016/j.advwatres.2018.06.004)
 
 ### [Carrassi et al. 2018](https://doi.org/10.1002/wcc.535)
 Gentle introduction of data assimilation methods for geosciences.
