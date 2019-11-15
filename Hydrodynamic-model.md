@@ -10,7 +10,7 @@ DEM and friction are usually assumed to be time-invariant, though this is not st
 * Friction changes due to in-channel vegetation changes, land use changes
 
 Other forcings:
-* Structures (weirs, dams, sewer network, ...)
-* Controls (spillways, sluice gates, ...)
+* Structures (weirs, dams, sewer network, bridges, ...)
+* Controls (spillways, sluice gates, pumps, ...)
 * Water abstraction (irrigation, industrial, domestic)
 * Hydrological sources: rainfall, infiltration, evapotranspiration
