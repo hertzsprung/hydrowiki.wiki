@@ -1,0 +1,3 @@
+* Malpasset
+* Tous
+* Toce Valley
