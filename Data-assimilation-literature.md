@@ -1,3 +1,8 @@
+### [Cooper 2019a](https://doi.org/10.5194/hess-23-2541-2019)
+
+### [Cooper 2019b](http://centaur.reading.ac.uk/86020/)
+* PhD thesis
+
 ### [Jiang et al. 2019](https://doi.org/10.1016/j.rse.2019.03.014)
 
 ### [Ziliani et al. 2019](https://doi.org/10.1016/j.jhydrol.2019.123924)
@@ -18,6 +23,8 @@ Gentle introduction of data assimilation methods for geosciences.
 * Filtering: assimilate past and present data, most common type
 * Smoothing: assimilate past, present and future data, used to create a reanalysis
 
+### [Cooper et al. 2018](https://doi.org/10.1016/j.envsoft.2018.03.013)
+
 ### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y)
 Review of remote sensing and data assimilation methods.
 
@@ -30,9 +37,15 @@ Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to r
 
 ### [Giustarini et al. 2011](https://doi.org/10.5194/hess-15-2349-2011)
 
+### [Rici et al. 2011](https://doi.org/10.5194/hess-15-3555-2011)
+
 ### [Matgen et al. 2010](https://doi.org/10.5194/hess-14-1773-2010)
 
+### [Hostache et al. 2010](https://doi.org/10.1016/j.jhydrol.2010.07.003)
+
 ### [Hostache et al. 2009](https://doi.org/10.1109/TGRS.2008.2008718)
+
+### [Lai and Monnier 2009](https://doi.org/10.1016/j.jhydrol.2009.07.058)
 
 ### [Neal et al. 2009](https://doi.org/10.1002/hyp.7518)
 
