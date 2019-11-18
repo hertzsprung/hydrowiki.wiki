@@ -1,5 +1,8 @@
 Brain dump
 
+Direction:
+* joint state-parameter estimation including 2D friction seems a good direction
+
 Uncertainties in:
 * inflow
 * friction (less studied according to Cooper
