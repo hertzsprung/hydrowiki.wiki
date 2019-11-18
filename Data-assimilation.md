@@ -3,6 +3,7 @@ Brain dump
 * Inflow correction
 * DEM uncertainty
 * What does sequential assimilation versus online assimilation mean?
+* Joint state-parameter estimation
 
 Observation data
 * Gauges
