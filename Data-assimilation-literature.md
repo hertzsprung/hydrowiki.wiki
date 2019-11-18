@@ -2,6 +2,9 @@
 
 ### [Cooper 2019b](http://centaur.reading.ac.uk/86020/)
 * PhD thesis
+* Joint state-parameter estimation of channel friction
+* Inflow and channel friction errors are interdependent
+* Directly assimilate SAR backscatter (avoids SAR image processing)
 
 ### [Jiang et al. 2019](https://doi.org/10.1016/j.rse.2019.03.014)
 
