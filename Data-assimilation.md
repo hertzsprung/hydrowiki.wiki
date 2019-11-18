@@ -2,7 +2,7 @@ Brain dump
 
 Uncertainties in:
 * inflow
-* friction
+* friction (less studied according to Cooper
 * channel bathymetry and floodplain topography
 
 Topics:
@@ -11,6 +11,7 @@ Topics:
 * Joint state-parameter estimation
 * what is a twin experiment?
 * "open loop" means no assimilation
+* equifinality is problematic: two different model configurations can lead to similar outcomes
 
 Observation data
 * Gauges
