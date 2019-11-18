@@ -5,10 +5,11 @@ Uncertainties in:
 * friction
 * channel bathymetry and floodplain topography
 
+Topics:
 * Inflow correction
-* DEM uncertainty
 * What does sequential assimilation versus online assimilation mean?
 * Joint state-parameter estimation
+* what is a twin experiment?
 
 Observation data
 * Gauges
