@@ -51,7 +51,7 @@ Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to r
 
 ### [Giustarini et al. 2011](https://doi.org/10.5194/hess-15-2349-2011)
 
-### [Rici et al. 2011](https://doi.org/10.5194/hess-15-3555-2011)
+### [Ricci et al. 2011](https://doi.org/10.5194/hess-15-3555-2011)
 
 ### [Matgen et al. 2010](https://doi.org/10.5194/hess-14-1773-2010)
 
