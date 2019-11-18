@@ -1,7 +1,6 @@
 ### [Cooper 2019a](https://doi.org/10.5194/hess-23-2541-2019)
 
-### [Cooper 2019b](http://centaur.reading.ac.uk/86020/)
-* PhD thesis
+### [Cooper 2019b](http://centaur.reading.ac.uk/86020/) [PhD thesis]
 * Joint state-parameter estimation of channel friction
 * Inflow and channel friction errors are interdependent
 * Directly assimilate SAR backscatter (avoids SAR image processing)
@@ -26,19 +25,29 @@ Gentle introduction of data assimilation methods for geosciences.
 
 ### [Cooper et al. 2018](https://doi.org/10.1016/j.envsoft.2018.03.013)
 
-### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y)
+### [Hostache et al. 2018](https://doi.org/10.1029/2017WR022205)
+
+### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y) [review]
 Review of remote sensing and data assimilation methods.
 
 ### [Mason et al. 2016](https://doi.org/10.1016/j.rse.2015.11.018)
 Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to reduce TanDEM-X uncertainties.
 
-### [Mason et al. 2015](https://doi.org/10.3389/feart.2015.00043)
-
 ### [Monnier et al. 2016](https://doi.org/10.1016/j.advwatres.2016.07.005)
+
+### [Tirupathi et al. 2016](https://doi.org/10.1016/j.advwatres.2015.12.021)
+
+### [Wood et al. 2016](https://doi.org/10.5194/hess-20-4983-2016)
+
+### [Mason et al. 2015](https://doi.org/10.3389/feart.2015.00043)
 
 ### [García-Pintado et al. 2015](https://doi.org/10.1016/j.jhydrol.2015.01.084)
 
+### [Andreadis and Schumann 2014](https://doi.org/10.1016/j.advwatres.2014.06.006)
+
 ### [García-Pintado et al. 2013](https://doi.org/10.1016/j.jhydrol.2013.03.050)
+
+### [Giustarini et al. 2012](https://doi.org/10.1117/12.974655)
 
 ### [Giustarini et al. 2011](https://doi.org/10.5194/hess-15-2349-2011)
 
@@ -54,7 +63,13 @@ Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to r
 
 ### [Neal et al. 2009](https://doi.org/10.1002/hyp.7518)
 
+### [Schumann et al. 2009](https://doi.org/10.1029/2008RG000274) [review]
+
 ### [Durand et al. 2008](https://doi.org/10.1029/2008GL034150)
 Reducing uncertainties in river channel bathymetry using [[lisflood-fp]] and synthetic [[SWOT satellite|Surface water ocean topography satellite]] data.
 
 ### [Andreadis et al. 2007](https://doi.org/10.1029/2007GL029721)
+
+### [Matgen et al. 2007a](https://doi.org/10.1016/j.jag.2006.03.003)
+
+### [Matgen et al. 2007b](https://iahs.info/uploads/dms/14108.15-78-88-26-Matgen.pdf)
