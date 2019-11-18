@@ -6,6 +6,8 @@
 * Directly assimilate SAR backscatter (avoids SAR image processing)
 
 ### [Jiang et al. 2019](https://doi.org/10.1016/j.rse.2019.03.014)
+* Joint calibration of distributed roughness parameter and channel bathymetry cross sections
+* Regularization terms ensure smoothly-varying fields
 
 ### [Shastry and Durand 2019](https://doi.org/10.3389/feart.2018.00243)
 Reduce uncertainties in DEM data using a particle batch smoother method.  Applied to the [[lisflood-fp]] [[Buscot test case]] using synthetic DEM uncertainties.
@@ -27,6 +29,10 @@ Gentle introduction of data assimilation methods for geosciences.
 
 ### [Hostache et al. 2018](https://doi.org/10.1029/2017WR022205)
 
+### [Schneider et al. 2018a](https://doi.org/10.1016/j.jhydrol.2017.11.052)
+
+### [Schneider et al. 2018b](https://doi.org/10.1016/j.advwatres.2017.11.027)
+
 ### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y) [review]
 Review of remote sensing and data assimilation methods.
 
@@ -39,11 +45,15 @@ Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to r
 
 ### [Wood et al. 2016](https://doi.org/10.5194/hess-20-4983-2016)
 
-### [Mason et al. 2015](https://doi.org/10.3389/feart.2015.00043)
+### [Domeneghetti et al. 2015](https://doi.org/10.1002/hyp.10507)
 
 ### [García-Pintado et al. 2015](https://doi.org/10.1016/j.jhydrol.2015.01.084)
 
+### [Mason et al. 2015](https://doi.org/10.3389/feart.2015.00043)
+
 ### [Andreadis and Schumann 2014](https://doi.org/10.1016/j.advwatres.2014.06.006)
+
+### [Domeneghetti et al. 2014](https://doi.org/10.1016/j.rse.2014.04.007)
 
 ### [García-Pintado et al. 2013](https://doi.org/10.1016/j.jhydrol.2013.03.050)
 
