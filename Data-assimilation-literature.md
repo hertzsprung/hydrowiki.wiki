@@ -26,6 +26,8 @@ Assimilation of [[SAR|Synthetic aperature radar]] flood extent observations to r
 
 ### [Monnier et al. 2016](https://doi.org/10.1016/j.advwatres.2016.07.005)
 
+### [García-Pintado et al. 2015](https://doi.org/10.1016/j.jhydrol.2015.01.084)
+
 ### [Giustarini et al. 2011](https://doi.org/10.5194/hess-15-2349-2011)
 
 ### [Matgen et al. 2010](https://doi.org/10.5194/hess-14-1773-2010)
