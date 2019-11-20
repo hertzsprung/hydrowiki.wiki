@@ -33,6 +33,9 @@ Gentle introduction of data assimilation methods for geosciences.
 
 ### [Schneider et al. 2018b](https://doi.org/10.1016/j.advwatres.2017.11.027)
 
+
+### [Osio et al. 2017](https://doi.org/10.1002/2016WR020225)
+
 ### [Grimaldi et al. 2016](https://doi.org/10.1007/s10712-016-9378-y) [review]
 Review of remote sensing and data assimilation methods.
 
