@@ -13,4 +13,11 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
 * [[IMPREX]] and [[HEPEX]]
 
 ### [Flood Forecasting Centre – 10 years of operations, learning and a view to the future](http://www.hydrology.org.uk/dms-files.php?id=1434&action=doc), Charlie Pilling, Flood Forecasting Centre
+* Flood warning level 'barcode' (green/orange/yellow/red), worst in 2014
+* Flood forecasting centre is 50/50 collaboration between Met Office and Environment Agency
+* Went operational 2009, forecasts all natural sources of flooding, info for emergency responders in England and Wales
+* R&D into *multi-source and concurrent flooding*, integrated modelling systems, probabilistic forecasts
+* long-duration floods impact health and safety
+* working with [[Natural hazards partnership]] to develop a surface water flooding hazard impact model (driven by convective rainfall)
+
 ### [Tackling uncertainty in flood forecasting](http://www.hydrology.org.uk/dms-files.php?id=1435&action=doc), Leonore Boelee, HR Wallingford
