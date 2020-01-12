@@ -15,9 +15,15 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
 ### [Flood Forecasting Centre – 10 years of operations, learning and a view to the future](http://www.hydrology.org.uk/dms-files.php?id=1434&action=doc), Charlie Pilling, Flood Forecasting Centre
 * Flood warning level 'barcode' (green/orange/yellow/red), worst in 2014
 * Flood forecasting centre is 50/50 collaboration between Met Office and Environment Agency
-* Went operational 2009, forecasts all natural sources of flooding, info for emergency responders in England and Wales
+* Went operational 2009, five-day forecasts of all natural flooding, info for emergency responders in England and Wales
 * R&D into *multi-source and concurrent flooding*, integrated modelling systems, probabilistic forecasts
 * long-duration floods impact health and safety
-* working with [[Natural hazards partnership]] to develop a surface water flooding hazard impact model (driven by convective rainfall)
+* surface water flooding hazard impact model
+** in conjunction with [[Natural hazards partnership]]
+** driven by convective rainfall
+** **going operational summer 2020**
+** probabilistic, spatially and temporally varying risk summaries
+* future plans: longer lead times (and tailored to event severity), rapid response with rapid data assimilation, impact verification, hazard impact modelling
+* currently, "forecaster-led judgement based on disparate, incomplete and sometimes contradictory information"
 
 ### [Tackling uncertainty in flood forecasting](http://www.hydrology.org.uk/dms-files.php?id=1435&action=doc), Leonore Boelee, HR Wallingford
