@@ -43,3 +43,5 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * Forecast -> decision -> response
 * Towards forecasting impact: the consequences of hazards, informs decision making, more popular with NGOs
 * Nowcasting: Lagrangian extropolation from radar observations of precipitation, nowcasting convective precipitation, drive hydrodynamic models from nowcasting weather model output ([Foresti et al. 2016](https://doi.org/10.5194/hess-20-505-2016))
+* Reservoir optimisation: tension between high water levels needed for hydropower, low water levels desired for flood protection
+* Black box models means AI/ML, which have no explicit physics, might be more useful where human control is involved (reservoirs, weirs, pumps)
