@@ -31,6 +31,7 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
   * ensemble: likely spread given known uncertainties in parameters/ICs/BCs
   * statistical: how likely is the forecast accurate given past performance? (only applicable at gauged points, considers total uncertainty only) 
   * combined
+* where to spend your compute budget? model/IC/rainfall uncertainties change over lead time [Van Steenbergen and Willems 2015](https://doi.org/10.1111/jfr3.12093)
 * "Using statistical methods to validate, adjust and reduce ensemble spread will become more mainstream"
 * Estimation of uncertainty in flood forecasts—A comparison of methods, [Boelee et al. 2018](https://doi.org/10.1111/jfr3.12516)
 * Flood forecasting and decision making in the new millennium. Where are we?, [Todini et al. 2017](https://doi.org/10.1007/s11269-017-1693-7)
