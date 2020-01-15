@@ -19,10 +19,10 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
 * R&D into *multi-source and concurrent flooding*, integrated modelling systems, probabilistic forecasts
 * long-duration floods impact health and safety
 * surface water flooding hazard impact model
-** in conjunction with [[Natural hazards partnership]]
-** driven by convective rainfall
-** **going operational summer 2020**
-** probabilistic, spatially and temporally varying risk summaries
+  * in conjunction with [[Natural hazards partnership]]
+  * driven by convective rainfall
+  * *going operational summer 2020*
+  * probabilistic, spatially and temporally varying risk summaries
 * future plans: longer lead times (and tailored to event severity), rapid response with rapid data assimilation, impact verification, hazard impact modelling
 * currently, "forecaster-led judgement based on disparate, incomplete and sometimes contradictory information"
 
