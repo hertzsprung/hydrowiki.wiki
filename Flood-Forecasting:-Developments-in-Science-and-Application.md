@@ -31,8 +31,15 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
   * ensemble: likely spread given known uncertainties in parameters/ICs/BCs
   * statistical: how likely is the forecast accurate given past performance? (only applicable at gauged points, considers total uncertainty only) 
   * combined
-* where to spend your compute budget? model/IC/rainfall uncertainties change over lead time [Van Steenbergen and Willems 2015](https://doi.org/10.1111/jfr3.12093)
+* where to spend your compute budget? model/IC/rainfall uncertainties change over lead time ([Van Steenbergen and Willems 2015](https://doi.org/10.1111/jfr3.12093))
 * "Using statistical methods to validate, adjust and reduce ensemble spread will become more mainstream"
 * Estimation of uncertainty in flood forecasts—A comparison of methods, [Boelee et al. 2018](https://doi.org/10.1111/jfr3.12516)
 * Flood forecasting and decision making in the new millennium. Where are we?, [Todini et al. 2017](https://doi.org/10.1007/s11269-017-1693-7)
+* A nonparametric data-based approach for probabilistic flood forecasting
+in support of uncertainty communication, [Van Steenbergen et al. 2012](https://doi.org/10.1016/j.envsoft.2012.01.013)
 * Uncertainty decomposition and reduction in river flood forecasting: Belgian case study, [Van Steenbergen and Willems 2015](https://doi.org/10.1111/jfr3.12093)
+
+### [A	global perspective on developments in operational flood	forecasting systems, with emphasis on the management of uncertainties](http://www.hydrology.org.uk/dms-files.php?id=1436&action=doc), Jan Verkade, Deltares
+* Forecast -> decision -> response
+* Towards forecasting impact: the consequences of hazards, informs decision making, more popular with NGOs
+* Nowcasting: Lagrangian extropolation from radar observations of precipitation, nowcasting convective precipitation, drive hydrodynamic models from nowcasting weather model output ([Foresti et al. 2016](https://doi.org/10.5194/hess-20-505-2016))
