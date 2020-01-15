@@ -27,3 +27,9 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
 * currently, "forecaster-led judgement based on disparate, incomplete and sometimes contradictory information"
 
 ### [Tackling uncertainty in flood forecasting](http://www.hydrology.org.uk/dms-files.php?id=1435&action=doc), Leonore Boelee, HR Wallingford
+* Uncertainty methods can be classed as:
+  * ensemble: likely spread given known uncertainties in parameters/ICs/BCs
+  * statistical: how likely is the forecast accurate given past performance? (only applicable at gauged points, considers total uncertainty only)
+  * combined
+* Estimation of uncertainty in flood forecasts—A comparison of methods, [Boelee et al. 2018](https://doi.org/10.1111/jfr3.12516)
+* Flood forecasting and decision making in the new millennium. Where are we?, [Todini et al. 2017](https://doi.org/10.1007/s11269-017-1693-7)
