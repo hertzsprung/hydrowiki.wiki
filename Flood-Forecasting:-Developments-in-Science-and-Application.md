@@ -33,3 +33,4 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
   * combined
 * Estimation of uncertainty in flood forecasts—A comparison of methods, [Boelee et al. 2018](https://doi.org/10.1111/jfr3.12516)
 * Flood forecasting and decision making in the new millennium. Where are we?, [Todini et al. 2017](https://doi.org/10.1007/s11269-017-1693-7)
+* Uncertainty decomposition and reduction in river flood forecasting: Belgian case study, [Van Steenbergen and Willems 2015](https://doi.org/10.1111/jfr3.12093)
