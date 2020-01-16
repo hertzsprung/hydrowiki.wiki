@@ -51,3 +51,7 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
   * False alerts/crying wolf, not clear whether this means people ignore forecast warnings
   * veteran weather forecasters make prediction on observation data alone, then check their prediction against computer model
   * decision making under uncertainty, [deepuncertainty.org](https://www.deepuncertainty.org) at Delft
+
+### [[Establishing the national flood forecasting and warning service in Ireland](http://www.hydrology.org.uk/dms-files.php?id=1437&action=doc)], Matthew Roberts, Met Éireann
+* Flood forecasting division is quite new, running operational trials in 2019 to evaluate four hydrological models
+* Also lot of effort on coastal modelling
