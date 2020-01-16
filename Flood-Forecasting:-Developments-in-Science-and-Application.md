@@ -45,3 +45,9 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * Nowcasting: Lagrangian extropolation from radar observations of precipitation, nowcasting convective precipitation, drive hydrodynamic models from nowcasting weather model output ([Foresti et al. 2016](https://doi.org/10.5194/hess-20-505-2016))
 * Reservoir optimisation: tension between high water levels needed for hydropower, low water levels desired for flood protection
 * Black box models means AI/ML, which have no explicit physics, might be more useful where human control is involved (reservoirs, weirs, pumps)
+* Past forecasts not routinely verified in operational use, except by hydropower companies
+* Although mandates often from national/regional authorities, continental ([[EFAS]]) and global scale ([[GLoFAS]], [[E-Hype]], [[GLOFFIS]]) are emerging
+* psychology aspects:
+  * False alerts/crying wolf, not clear whether this means people ignore forecast warnings
+  * veteran weather forecasters make prediction on observation data alone, then check their prediction against computer model
+  * decision making under uncertainty, [deepuncertainty.org](https://www.deepuncertainty.org) at Delft
