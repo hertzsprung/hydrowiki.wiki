@@ -3,6 +3,7 @@
 * Department for Infrastructure (Northern Ireland)
 * Environment Agency
 * Health and Safety Executive
+* Manx Utilities
 * Met Office
 * National Centre for Atmospheric Science
 * National Oceanography Centre
