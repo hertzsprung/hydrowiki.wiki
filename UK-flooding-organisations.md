@@ -1,10 +1,12 @@
 * British Geological Survey
 * Centre for Ecology and Hydrology
+* Department for Infrastructure (Northern Ireland)
 * Environment Agency
 * Health and Safety Executive
 * Met Office
 * National Centre for Atmospheric Science
 * National Oceanography Centre
+* Natural Resources Wales
 * Ordnance Survey
 * Public Health England
 * Scottish Environment Protection Agency
