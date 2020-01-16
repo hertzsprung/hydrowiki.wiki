@@ -52,6 +52,10 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
   * veteran weather forecasters make prediction on observation data alone, then check their prediction against computer model
   * decision making under uncertainty, [deepuncertainty.org](https://www.deepuncertainty.org) at Delft
 
-### [[Establishing the national flood forecasting and warning service in Ireland](http://www.hydrology.org.uk/dms-files.php?id=1437&action=doc)], Matthew Roberts, Met Éireann
+### [Establishing the national flood forecasting and warning service in Ireland](http://www.hydrology.org.uk/dms-files.php?id=1437&action=doc)], Matthew Roberts, Met Éireann
 * Flood forecasting division is quite new, running operational trials in 2019 to evaluate four hydrological models
 * Also lot of effort on coastal modelling
+
+### [The feasibility of future flood warning systems on the Isle of Man](http://www.hydrology.org.uk/dms-files.php?id=1438&action=doc), Gemma Toher, Lancaster University
+* Flash floods prevalant: lag times of 1hr--3hrs from peak rainfall to peak river flow
+* "It’s not possible to accurately forecast flooding in some areas such as parts of north Cornwall, where steep valleys mean that rivers can rise so rapidly after heavy rain that, with current technology, there’s not enough time to issue warnings" EA, 2005
