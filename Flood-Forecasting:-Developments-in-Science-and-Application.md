@@ -60,4 +60,13 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * Flash floods prevalant: lag times of 1hr--3hrs from peak rainfall to peak river flow
 * "It’s not possible to accurately forecast flooding in some areas such as parts of north Cornwall, where steep valleys mean that rivers can rise so rapidly after heavy rain that, with current technology, there’s not enough time to issue warnings" EA, 2005
 * Choice of rainfall-runoff mode: process-based/conceptual/empirical ([ANN](https://en.wikipedia.org/wiki/Artificial_neural_network))/data-based mechanistic
-* Data-based mechanistic model ([Leedal et al. 2013](https://doi.org/10.5194/hess-17-177-2013), [Romaniwicz et al. 2006](https://doi.org/10.1029/2005WR004373)), [PC IHACRES](https://www.ceh.ac.uk/services/pc-ihacres))
+* Data-based mechanistic model ([Leedal et al. 2013](https://doi.org/10.5194/hess-17-177-2013), [Romanowicz et al. 2006](https://doi.org/10.1029/2005WR004373)), [PC IHACRES](https://www.ceh.ac.uk/services/pc-ihacres))
+
+### [Flood forecasting and warning developments in Scotland](http://www.hydrology.org.uk/dms-files.php?id=1439&action=doc), Pascal Lardet, SEPA
+* [Flood warning development framework 2017--2021](https://www.sepa.org.uk/media/219818/sepa-flood-warning-development-framework-2017-2021.pdf)
+
+### [Flood forecasting development in Wales](http://www.hydrology.org.uk/dms-files.php?id=1440&action=doc), Samantha Mitchell, Natural Resources Wales
+* As of 2019, around 90 separate models (including [[Flood Modeller]]) covering 102 locations across 26 Welsh catchments; also 87 coastal locations covered using near-shore wave and overtopping models
+* Operational flood forecasts is cloud-hosted Deltares [[Delft-FEWS]], provided by [Method4](https://www.method4.co.uk/en/work/flood-forecast-web-service/)
+* Future plans: use ensemble met data and feed into hydro models, longer lead times, understand impacts
+* "The challenge is not building well calibrated models – the challenge is whether to trust the rainfall forecasts" (again, ensemble forecast should help)
