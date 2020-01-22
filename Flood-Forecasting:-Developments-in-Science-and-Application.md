@@ -59,3 +59,5 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 ### [The feasibility of future flood warning systems on the Isle of Man](http://www.hydrology.org.uk/dms-files.php?id=1438&action=doc), Gemma Toher, Lancaster University
 * Flash floods prevalant: lag times of 1hr--3hrs from peak rainfall to peak river flow
 * "It’s not possible to accurately forecast flooding in some areas such as parts of north Cornwall, where steep valleys mean that rivers can rise so rapidly after heavy rain that, with current technology, there’s not enough time to issue warnings" EA, 2005
+* Choice of rainfall-runoff mode: process-based/conceptual/empirical ([ANN](https://en.wikipedia.org/wiki/Artificial_neural_network))/data-based mechanistic
+* Data-based mechanistic model ([Leedal et al. 2013](https://doi.org/10.5194/hess-17-177-2013), [Romaniwicz et al. 2006](https://doi.org/10.1029/2005WR004373)), [PC IHACRES](https://www.ceh.ac.uk/services/pc-ihacres))
