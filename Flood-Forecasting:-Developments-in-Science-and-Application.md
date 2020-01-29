@@ -18,11 +18,12 @@ Workshop organised by the British Hydrological Society, 1 October 2019.
 * Went operational 2009, five-day forecasts of all natural flooding, info for emergency responders in England and Wales
 * R&D into *multi-source and concurrent flooding*, integrated modelling systems, probabilistic forecasts
 * long-duration floods impact health and safety
-* surface water flooding hazard impact model
+* surface water flooding hazard impact model (SWFHIM)
   * in conjunction with [[Natural hazards partnership]]
   * driven by convective rainfall
   * *going operational summer 2020*
   * probabilistic, spatially and temporally varying risk summaries
+  * combines inputs from MOGREPS rainfall into G2G with impact library (inundation maps, national receptor database, national population database) to produce real-time risk forecast (on life, transport, infrastructure, transport), leading to [[Flood Guidance Statement]]
 * future plans: longer lead times (and tailored to event severity), rapid response with rapid data assimilation, impact verification, hazard impact modelling
 * currently, "forecaster-led judgement based on disparate, incomplete and sometimes contradictory information"
 
@@ -77,3 +78,17 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * Want to consolidate into one cloud-hosted Delft-FEWS system, built on [[Probability Distributed Model]] (rainfall-runoff model) and [[Flood Modeller]] -- called Incident Management Forecasting System (IMFS), due to go live Spring 2020
 * Forecasts generally get more detailed (like hydraulic indundation maps) with shorter lead times as confidence increases (would be good to increase confidence and be more detailed at longer lead times!)
 * Probabilistic modelling enables: forecast confidence measure (from ensemble spread); automatic flood alerts based on most probable (median) outcome
+
+### [Forecasting	everywhere:	recent	developments	in	national	scale	flood	and	impact	
+forecasting](http://www.hydrology.org.uk/dms-files.php?id=1442&action=doc), Steven Cole, CEH
+* Move from lumped to distributed model means fewer parameters and less calibration, spatial datasets, gridded rainfall estimates, better for ungauged sites
+* CEH G2G distributed hydrological model, 1km grid, 15min, uses terrain/soil/geology/land-cover data, probabilistic, runs nationally and locally; used operationally, informs [[Flood Guidance Statement]]s
+* local and national model verification used to measure performance and inform future model investment, provides evidence for model unification
+* high-resolution (~1km) NWP rainfall forecast helps with flood forecast ([Roberts et al. 2009]( https://doi.org/10.1002/met.94), part of a special issue on flood forecasting)
+* *rapid response catchments* are small, ungauged, hard to forecast
+
+### * [Providing flood	forecasts and impacts online – our approach and	user feedback](http://www.hydrology.org.uk/dms-files.php?id=1443&action=doc), Faye Burrows, Environment Agency/gov.uk
+* moving away from EA website to gov.uk website
+* river time-series (observations, then dotted line for forecast)
+* local impacts (list of water levels and corresponding impact on roads, railway stations, etc)
+* https://flood-alpha.aws.defra.cloud/ ; username pilot; password forecast1
