@@ -79,16 +79,17 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * Forecasts generally get more detailed (like hydraulic indundation maps) with shorter lead times as confidence increases (would be good to increase confidence and be more detailed at longer lead times!)
 * Probabilistic modelling enables: forecast confidence measure (from ensemble spread); automatic flood alerts based on most probable (median) outcome
 
-### [Forecasting	everywhere:	recent	developments	in	national	scale	flood	and	impact	
-forecasting](http://www.hydrology.org.uk/dms-files.php?id=1442&action=doc), Steven Cole, CEH
+### [Forecasting everywhere: recent developments in national scale flood and impact forecasting](http://www.hydrology.org.uk/dms-files.php?id=1442&action=doc), Steven Cole, CEH
 * Move from lumped to distributed model means fewer parameters and less calibration, spatial datasets, gridded rainfall estimates, better for ungauged sites
 * CEH G2G distributed hydrological model, 1km grid, 15min, uses terrain/soil/geology/land-cover data, probabilistic, runs nationally and locally; used operationally, informs [[Flood Guidance Statement]]s
 * local and national model verification used to measure performance and inform future model investment, provides evidence for model unification
 * high-resolution (~1km) NWP rainfall forecast helps with flood forecast ([Roberts et al. 2009]( https://doi.org/10.1002/met.94), part of a special issue on flood forecasting)
 * *rapid response catchments* are small, ungauged, hard to forecast
 
-### * [Providing flood	forecasts and impacts online – our approach and	user feedback](http://www.hydrology.org.uk/dms-files.php?id=1443&action=doc), Faye Burrows, Environment Agency/gov.uk
+### [Providing flood forecasts and impacts online – our approach and	user feedback](http://www.hydrology.org.uk/dms-files.php?id=1443&action=doc), Faye Burrows, Environment Agency/gov.uk
 * moving away from EA website to gov.uk website
 * river time-series (observations, then dotted line for forecast)
 * local impacts (list of water levels and corresponding impact on roads, railway stations, etc)
 * https://flood-alpha.aws.defra.cloud/ ; username pilot; password forecast1
+
+### [Cost-effective flood forecasting	for community-based early warning systems](http://www.hydrology.org.uk/dms-files.php?id=1444&action=doc), Paul Smith, Lancaster University
