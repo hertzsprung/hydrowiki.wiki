@@ -71,7 +71,9 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * Future plans: use ensemble met data and feed into hydro models, longer lead times, understand impacts
 * "The challenge is not building well calibrated models – the challenge is whether to trust the rainfall forecasts" (again, ensemble forecast should help)
 
-### [Consolidating, standardising and simplifying England's flood forecasting system](http://www.hydrology.org.uk/dms-files.php?id=1441&action=doc), Paul Wass, JBA Consulting
+### [Consolidating, standardising and simplifying England's flood forecasting system](http://www.hydrology.org.uk/dms-files.php?id=1441&action=doc), Paul Wass, JBA Consulting; [Improving the flood forecasting capability and service in	England](http://www.hydrology.org.uk/dms-files.php?id=1445&action=doc), Neil Ryan, Environment Agency
 * EA vision: probabilistic forecasts, flood extents, greater (national?) coverage
 * Difficult because: 7 [[Delft-FEWS]] systems configured separately, hardware too old to run ensembles, various river and rainfall-runoff models
-* Want to consolidate into one cloud-hosted Delft-FEWS system, built on [[Probability Distributed Model]] (rainfall-runoff model) and [[Flood Modeller]]
+* Want to consolidate into one cloud-hosted Delft-FEWS system, built on [[Probability Distributed Model]] (rainfall-runoff model) and [[Flood Modeller]] -- called Incident Management Forecasting System (IMFS), due to go live Spring 2020
+* Forecasts generally get more detailed (like hydraulic indundation maps) with shorter lead times as confidence increases (would be good to increase confidence and be more detailed at longer lead times!)
+* Probabilistic modelling enables: forecast confidence measure (from ensemble spread); automatic flood alerts based on most probable (median) outcome
