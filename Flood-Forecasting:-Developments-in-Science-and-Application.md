@@ -1,5 +1,21 @@
 Workshop organised by the British Hydrological Society, 1 October 2019.
 
+## Summary
+Emphasis on:
+* End-to-end forecasting, from NWP rainfall to impact
+* Greater spatial coverage
+* Longer lead times
+* Probabilistic forecasting and data assimilation
+* Long-duration floods (simulating drainage becomes important)
+* Multi-source and concurrent flooding
+* Surface water flash flood forecasting hard: convective rainfall hard to forecast, short lag between peak rainfall and peak river flow, steep valleys
+
+Recent developments:
+* EA is unifying flood modelling across England, using Delft-FEWS and Flood Modeller
+* Incident Management Forecasting System going live Spring 2020
+* Surface water forecast going live Summer 2020
+* Is EA using G2G or PDM or both?  Conflicting information amongst talks.
+
 ### [Developments in flood forecasting science](http://www.hydrology.org.uk/dms-files.php?id=1433&action=doc), Hannah Cloke, University of Reading
 
 * "biggest challenge ... is communicating the uncertainties around the location and timing of flood events." -- Linda Speight
