@@ -93,3 +93,5 @@ in support of uncertainty communication, [Van Steenbergen et al. 2012](https://d
 * https://flood-alpha.aws.defra.cloud/ ; username pilot; password forecast1
 
 ### [Cost-effective flood forecasting	for community-based early warning systems](http://www.hydrology.org.uk/dms-files.php?id=1444&action=doc), Paul Smith, Lancaster University
+* [RiverTrack](http://www.rivertrack.org) hyper-local river monitoring (with smart meter-style river level monitors)
+in Scotland
