@@ -2,3 +2,11 @@
 
 * Spectrum of hydrological models, can be classified according to space (lumped/distributed), physical/conceptual, continuum/bucket-based, top-down/bottom-up
 * To some extent, all models are spatially lumped (like cells in hydraulic model), contain conceptual elements (sub-grid parametrisations?), all are based on physics at some spatial/temporal scale
+* Paper presents for and against arguments for typical criticisms: "Bucket models have a poor physical and theoretical basis", "Continuum-based models are applied at scales for which their equations were not developed", "Conceptual models are too simplistic and cannot adequately represent natural heterogeneity", "Physically based models are too complex and give a deceptive sense of accuracy", "Physically based models have too many degrees of freedom and cannot be meaningfully constrained"
+* too much calibration with too many model parameters leads to equifinality (with insufficient amount and quality of data, the problem is ill-posed and many different models giving acceptable solutions); and "mathematical marionettes"
+* no matter how advanced technology gets, observations of all quantities (e.g. soil and vegetation properties) will never be able to cover large areas at fine resolution
+* all models must truncate at some spatial resolution: question is what scale to truncate at without losing _information content_
+* high resolution physically-based models are particularly good at gaining process understanding by performing virtual experiments -- even if they can't be validated properly against observations
+* "We are currently in a position where we, in an exaggerated way, feed wrong models with wrong input data and calibrate
+them to wrong output data to obtain wrong parameters. In the light of so many unknowns, comprehensive, systematic, end-to-end uncertainty analysis needs finally to become a standard component of any modelling study. This applies to any type of model."
+* "as full uncertainty analysis of physically based continuum models may remain computationally challenging for the foreseeable future, it may be worth considering reporting results in model ensembles, similar to what is common practice, for example, in atmospheric sciences."
