@@ -6,7 +6,7 @@ Joint work between [JBA](https://www.jbaconsulting.com/) and [Lancaster Environm
 * Rainfall is uniform over 5km^2 tiles
 * [[Revitalised Flood Hydrograph]] (ReFH) infiltration and urban drainage
 * Interventions are:
-  * Tree planting: changes (spatially distributed) roughness parameter (although trees affect evaporation, transpiration, percolation, infiltration)
+  * Tree planting: changes (spatially distributed) roughness parameter (although trees affect evaporation, transpiration, percolation, infiltration) -- backwater effects from tree planting can be dangerous, though, if planted downstream of inhabitation
   * Flood storage: by modifying the DEM (using JBA Runoff Attenuation Feature Finder to decide where water tends to pool)
 
 * Considers cross-product of various interventions, and various rainfall scenarios
@@ -14,6 +14,6 @@ Joint work between [JBA](https://www.jbaconsulting.com/) and [Lancaster Environm
 * Need to avoid stream synchronisation that is predicted for certain interventions and rainfall scenarios: it could make flooding even worse!
 * Property-level impacts
 * Real-time event footprints
-* "worst credible case" based on Met Office rainfall scenarios
+* "worst credible case" (Desmond+) based on Met Office rainfall scenarios
 * spatial joint probability (30 plausible scenarios)
 * 1700 tonnes of water per second in Storm Desmond in Eden catchment
