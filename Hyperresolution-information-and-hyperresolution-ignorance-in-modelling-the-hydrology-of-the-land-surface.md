@@ -2,3 +2,4 @@
 
 * PDEs are suitable for modelling atmospheric flow, but not for subsurface heat and water transport, where far less is known
 * Hyperresolution simulations can look realistic, but are not necessarily accurate, which can be misleading
+* at hyperresolution, more feedback of uncertainties/misinformation between land-atmosphere fluxes in coupled modelling
