@@ -12,5 +12,5 @@ DEM and friction are usually assumed to be time-invariant, though this is not st
 Other forcings:
 * Structures (weirs, dams, sewer network, bridges, ...)
 * Controls (spillways, sluice gates, pumps, ...)
-* Water abstraction (irrigation, industrial, domestic)
+* [[Water abstraction]]
 * Hydrological sources: rainfall, infiltration, evapotranspiration
