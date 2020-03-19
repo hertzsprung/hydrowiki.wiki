@@ -1,22 +1,22 @@
 ## Computational
-* Unified hydrodynamic modelling across catchments
+Faster, bigger domain/higher resolution, more numerical accuracy not really needed?
+
+* Unified hydrodynamic modelling across catchments [bigger domain]
   * potentially relevant to surface water modelling ([Beven et al. 2015](https://doi.org/10.1007/s11430-014-5003-4))
-* Reduced precision
-* Parallel-in-time
-* Mixed FV1/DG2
-* HPC-grade model: MPI/OpenMP/CUDA
+* Reduced precision [faster]
+* Parallel-in-time [faster]
+* Mixed FV1/DG2 [faster]
+* HPC-grade model: MPI/OpenMP/CUDA [faster/bigger domain]
 
-## Coupling
-* Two-way atmosphere-hydro coupling
-  * Explicit rain-on-grid and evapotranspiration processes
-
-## Data
+## More physically realistic
+Argument whether or not this is useful, given lack of quality observations for validation, but can still serve a purpose as exploratory tool ([Hrachowitz and Clark 2017](https://doi.org/10.5194/hess-21-3953-2017))
 * OS MasterMap land use
   * land classification for spatially-varying friction, infiltration properties
 * OS MasterMap water network in hydrodynamic modelling
   * sounds like sewer network coupling?
   * improve model drainage through explicitly representation of water network
-
+* Two-way atmosphere-hydro coupling
+  * Explicit rain-on-grid and evapotranspiration processes
 * Include more human influences: water abstraction, dam control, irrigation, sluice gates
 
 ## Data assimilation
