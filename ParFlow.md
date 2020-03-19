@@ -12,3 +12,4 @@
 * CUDA support
 * [Reactive transport](https://en.wikipedia.org/wiki/Reactive_transport_modeling_in_porous_media)
 * [JUBE](http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/JUBE/_node.html) benchmarking, workflow reproducibility
+* Water management and interventions (pumping, irrigation, diversions)
