@@ -8,9 +8,10 @@ Good overview from [Community Land Model](http://www.cesm.ucar.edu/models/clm/)
 
 * focuses on ecology, water cycle, radiative transfer
 * vegetation, land management, biogeochemistry
-* snow, soil, lakes, dust
+* snow, soil, lakes, dust, fire
 
 ## Hydrological model
+* rainfall, river flow, surface runoff, groundwater, evapotranspiration
 
 ## Hydrodynamic model
 
