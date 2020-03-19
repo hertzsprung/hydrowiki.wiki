@@ -2,6 +2,7 @@
 * Unified hydrodynamic modelling across catchments
   * potentially relevant to surface water modelling ([Beven et al. 2015](https://doi.org/10.1007/s11430-014-5003-4))
 * Reduced precision
+* Parallel-in-time
 * Mixed FV1/DG2
 * HPC-grade model: MPI/OpenMP/CUDA
 
