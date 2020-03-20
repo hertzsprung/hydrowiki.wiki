@@ -1,5 +1,8 @@
 ## Atmospheric model
+* dynamical core
 * radiation
+* physics parameterisations: clouds, gravity wave drag, turbulence
+* chemistry
 
 ## Ocean model
 
