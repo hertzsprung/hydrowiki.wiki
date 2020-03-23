@@ -1,0 +1,3 @@
+* [Flood defences simply aren't good enough – here's what needs to be done](https://theconversation.com/flood-defences-simply-arent-good-enough-heres-what-needs-to-be-done-126781), November 2019, Liz Sharp
+* [Why flooding is still so difficult to predict and prepare for](https://theconversation.com/why-flooding-is-still-so-difficult-to-predict-and-prepare-for-126866), November 2019, Hannah Cloke
+* [Rivers are changing all the time, and it affects their capacity to contain floods](https://theconversation.com/rivers-are-changing-all-the-time-and-it-affects-their-capacity-to-contain-floods-126659), November 2019, Louise Slater et al.
