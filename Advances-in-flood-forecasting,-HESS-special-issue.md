@@ -1,4 +1,6 @@
-**[Arduino et al. 2005](https://doi.org/10.5194/hess-9-280-2005)**, part of the [Advances in Flood Forecasting Special Issue in HESS](https://www.hydrol-earth-syst-sci.net/special_issue57.html)
+https://www.hydrol-earth-syst-sci.net/special_issue57.html
+
+# Recent advances in flood forecasting and flood risk assessment, [Arduino et al. 2005](https://doi.org/10.5194/hess-9-280-2005)
 
 * probability of total boreal winter precip exceeding 2s.d. above normal will increase five-fold over parts of northern Europe over the next 100 years ([Palmer and Räisänen 2002](https://doi.org/10.1038/415512a))
 * flood forecast improvements rely on longer lead times and increased skill level in NWP rainfall: convection-resolving NWP models should alleviate under-prediction of convective rainfall and orographically-forced rainfall
