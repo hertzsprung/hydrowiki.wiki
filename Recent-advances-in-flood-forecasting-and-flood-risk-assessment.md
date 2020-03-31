@@ -7,8 +7,12 @@
 * data-driven hydrological models strongly rely on calibration, makes it difficult to cope with land use changes, etc; process-based models "more likely to represent the cause-effect relationships"
 * process-oriented hydrological models have potential for predictions in ungauged basins (where calibration may not be feasible)
 * LISFLOOD-FP is an extension module of LISFLOOD, both preferred for flood forecasting in large river basins (why?)
-* "quantifying uncertainty is increasingly relevant as political pressure mounts to provide medium to long-term flood forecasts from NWP"
 
 ## Uncertainty quantification
+"Quantifying uncertainty is increasingly relevant as political pressure mounts to provide medium to long-term flood forecasts from NWP"
+
 * [Hunter et al. 2005](https://doi.org/10.5194/hess-9-412-2005) use GLUE with LISFLOOD-FP, find friction parameter is largest uncertainty for 2D diffusion wave solver for low-lying areas
 * [Pappenberger et al. 2005](https://doi.org/10.5194/hess-9-381-2005) also use GLUE with model chain: ensemble NWP -> LISFLOOD -> LISFLOOD-FP
+
+## Operational flood forecasting
+* Information fails to reach target audience: management/human/social problems in chain of communication
