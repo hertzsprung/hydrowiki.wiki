@@ -1,6 +1,6 @@
 1. How to decide whether a model is fit for purpose
 2. How to improve process representations in hydrological models
-3. How to take advantage of 'Models of Everywhere'
+3. How to take advantage of '[[Models of Everywhere]]'
 
 * better forcing data and validation data is needed:
   * uncertainties in point quantities: rainfall, discharge (especially maxima), evapotranspiration, and at catchment-scale: snowmelt, water storage
@@ -11,6 +11,7 @@
 * new measurement techniques are desired: e.g. gravity anomaly technique for measuring total water storage over an area
 * distinction between *simulation* models (to understand and test the science) and *forecast* models (for decision-making): simulation models should not use data assimilation to correct model deficiencies, but DA is helpful for forecasting (I don't really understand this distinction)
 * want to predict flow (celerities) and transport (conservative transport), where celerities are often faster than velocities (not sure what's meant here, it's not SWE terminology, it's hydrology terminology)
+* [[Representative Elementary Watershed framework]]: comprising mass, energy and momentum balance equations
 
 * antecedant conditions important for flash floods
 * [Freeze and Harlan 1969]() advocate measuring model parameters rather than calibrating them
