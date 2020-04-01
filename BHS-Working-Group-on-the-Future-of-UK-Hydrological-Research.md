@@ -1,0 +1,2 @@
+* [Working group report](http://www.hydrology.org.uk/assets/Documents/BHS-WG-Long-Report-Final.docx)
+* [Developing observational methods to drive future hydrological science: Can we make a start as a community?](https://doi.org/10.1002/hyp.13622)
