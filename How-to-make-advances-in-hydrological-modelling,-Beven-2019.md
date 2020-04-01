@@ -19,5 +19,5 @@
 * [[Representative Elementary Watershed framework]]: comprising mass, energy and momentum balance equations
 
 * antecedant conditions important for flash floods
-* [Freeze and Harlan 1969]() advocate measuring model parameters rather than calibrating them
+* [Freeze and Harlan 1969](https://doi.org/10.1016/0022-1694(69)90020-1) advocate measuring model parameters rather than calibrating them
 * Mike Abbott wrote SWE hydraulic model packages DHI MIKE
