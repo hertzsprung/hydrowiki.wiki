@@ -1,6 +1,7 @@
 ## Events
 * [[Flood Forecasting: Developments in Science and Application]], October 2019
 * [[Next Generation Land Surface and Hydrological Predictions]], September 2019
+* [[BHS Working Group on the Future of UK Hydrological Research]], April 2019
 
 ## Special issues
 * [[Urban flood resilience, Phil. Trans. Royal Soc. A special issue 2020]]
