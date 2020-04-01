@@ -1,3 +1,5 @@
+**[Article](https://doi.org/10.2166/nh.2019.134)**
+
 1. How to decide whether a model is fit for purpose
 2. How to improve process representations in hydrological models
 3. How to take advantage of '[[Models of Everywhere]]': fine resolution O(1 metre) predictions which local stakeholders can relate to and provide feedback on (as opposed to global 'hyperresolution' at O(1 km)).
