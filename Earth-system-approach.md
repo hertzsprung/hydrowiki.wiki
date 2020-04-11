@@ -15,6 +15,7 @@ GloFAS is currently 10km horizontal grid resolution, only suitable for medium-to
 * chemistry
 
 ## Ocean model
+* salinity
 
 ## Land surface model
 Good overview from [Community Land Model](http://www.cesm.ucar.edu/models/clm/)
