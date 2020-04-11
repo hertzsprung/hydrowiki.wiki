@@ -2,6 +2,10 @@ I should focus on the interface between flooding and NWP at the national (UK) sc
 * two-way exchange of water between land and atmosphere: rainfall, evaporation, transpiration, interception
 * bring together and blur the boundaries between NWP, coastal, ocean, land surface, hydrology and inundation modelling (Earth system approach)
 
+## Questions
+* why is continuous hydrodynamic modelling desirable? ([Bates 2012](https://doi.org/10.1002/hyp.9374))
+* whi is momentum conservation important for national-scale flood risk analysis? ([Bates 2012](https://doi.org/10.1002/hyp.9374))
+
 ## Computational
 Faster, bigger domain/higher resolution, more numerical accuracy not really needed?
 
