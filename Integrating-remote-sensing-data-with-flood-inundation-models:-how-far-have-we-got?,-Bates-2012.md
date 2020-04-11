@@ -1,3 +1,7 @@
+Hydrodynamic modelling is unique among environment science: high-resolution data is available to parameterise and validate models.
+
+* in hydrodynamic modelling, high-resolution terrain is far more important than accurate physics (e.g. turbulence closures)
+
 ## Shortcomings
 * Airborne lidar is not perfect, especially in urban areas (terrestrial lidar is better)
 * velocity is difficult to validate (discharge measurements are a limiting factor)
