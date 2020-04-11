@@ -1,6 +1,6 @@
-I should focus on the interface between flooding and NWP
+I should focus on the interface between flooding and NWP at the national (UK) scale
 * two-way exchange of water between land and atmosphere: rainfall, evaporation, transpiration, interception
-* bring together NWP, coastal, ocean, land surface, hydrology and inundation modelling (Earth system approach)
+* bring together and blur the boundaries between NWP, coastal, ocean, land surface, hydrology and inundation modelling (Earth system approach)
 
 ## Computational
 Faster, bigger domain/higher resolution, more numerical accuracy not really needed?
