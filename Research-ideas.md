@@ -27,5 +27,8 @@ Argument whether or not this is useful, given lack of quality observations for v
   * Explicit rain-on-grid and evapotranspiration processes
 * Include more human influences: water abstraction, dam control, irrigation, sluice gates
 
+### Hydroconditioning
+DEM blockage detection and removal: hydro-conditioning (could use ML techniques, or find thalweg, detect where watercourse gets interrupted by railway/roadway)
+
 ## Data assimilation
 * Inverse identification of blockages
