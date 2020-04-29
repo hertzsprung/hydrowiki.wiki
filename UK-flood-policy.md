@@ -1,0 +1,9 @@
+* National Flood Risk Assessment 2 (NaFRA2)
+* 2016, [National Flood Resilience Review](https://www.gov.uk/government/publications/national-flood-resilience-review)
+* 2009, [National Flood Risk Assessment 1](https://www.gov.uk/government/publications/flooding-in-england-national-assessment-of-flood-risk) (NaFRA)
+* 2008, [Pitt Review](https://webarchive.nationalarchives.gov.uk/20100812084907/http://archive.cabinetoffice.gov.uk/pittreview/_/media/assets/www.cabinetoffice.gov.uk/flooding_review/pitt_review_full%20pdf.pdf)
+
+* Flood and Coastal Risk Management (FCRM)
+* [Risk of Flooding from Rivers and Seas](https://data.gov.uk/dataset/bad20199-6d39-4aad-8564-26a46778fd94/risk-of-flooding-from-rivers-and-sea) (RoFRS)
+
+National-scale models sometimes called "strategic" models ([Blair et al., 2019](https://doi.org/10.1016/j.envsoft.2019.104521))
