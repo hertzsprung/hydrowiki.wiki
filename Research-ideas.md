@@ -29,6 +29,12 @@ Argument whether or not this is useful, given lack of quality observations for v
 
 ### Hydroconditioning
 DEM blockage detection and removal: hydro-conditioning (could use ML techniques, or find thalweg, detect where watercourse gets interrupted by railway/roadway)
+User would still be in control: computer would just highlight potential problems and suggest fixes
+JBA's surface water forecast needed over 90,000 manual DEM corrections over two months! ([Blair et al., 2019](https://doi.org/10.1016/j.envsoft.2019.104521))
+
+### Gauge position adjustment
+Experience from Eden catchment tells me: gauge positions are often inaccurate (and overly precise), often positioned on river bank, or in a nearby car park!  This is something that should be adjusted automatically: move gauge point a little bit to get best match between model and observations.
+Also potential discrepancies between DEM and river gauge elevation data (which might use a different terrain elevation)
 
 ## Data assimilation
 * Inverse identification of blockages
