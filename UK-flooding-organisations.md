@@ -11,6 +11,7 @@
 * Ordnance Survey
 * Public Health England
 * Scottish Environment Protection Agency
+* Lead Local Flood Authorities (LLFAs)
 
 ## Groups and collaborations
 * Natural Hazards Partnership
