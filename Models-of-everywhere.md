@@ -29,3 +29,7 @@ More detailed models exist in many places for: evaluating economics of proposed 
 Multiple model runs needed for uncertainty quantification and to study different scenarios/proposals.
 
 EA have over 1500 detailed local models, £17 million per year in modelling and mapping ([EA 2010--2015 modelling strategy](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/292949/geho0310bsbt-e-e.pdf)).
+
+Models should rerun frequently, such as when new data is ingested (unlike existing common practice where models are run infrequently).
+
+Observation -> Learning (through modelling) -> Adaptation (of model parameters, structure, etc) -> Model Selection (hypothesis testing and model rejection)
