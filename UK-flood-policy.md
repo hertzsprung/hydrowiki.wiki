@@ -7,6 +7,7 @@
 * Flood and Coastal Risk Management (FCRM)
 * [Risk of Flooding from Rivers and Seas](https://data.gov.uk/dataset/bad20199-6d39-4aad-8564-26a46778fd94/risk-of-flooding-from-rivers-and-sea) (RoFRS)
 * Risk of Flooding from Reservoirs
+* Catchment Flood Management Plans (CFMPs) covering 68 primary catchments in England
 * [Flooding after Storm Desmond](http://repo.floodalliance.net/jspui/handle/44111/2252), JBA Trust and Zurich Insurance
 
 National-scale models sometimes called "strategic" models ([Blair et al., 2019](https://doi.org/10.1016/j.envsoft.2019.104521))
