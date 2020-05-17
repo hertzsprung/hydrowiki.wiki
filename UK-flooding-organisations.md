@@ -1,8 +1,16 @@
+* **Department for Environment Food and Rural Affairs** (Defra) funds the Environment Agency
+* **Environment Agency** principal authority in England and Wales: forecasting, mapping, warnings, development advice, defence maintenance.  Manages grants for projects carried out by local authorities and internal drainage boards.
+* **Local authorities** focus on RoFSW, small watercourses, emergency planning, response, recovery.
+* **Internal drainage boards** (IDBs) in low-lying areas where water levels are actively managed
+* **Regional flood defence committees** (RFDCs)
+* **Local resilience forums** (LRFs) comprise emergency services, EA, NHS, water and energy utilities.
+* **Insurance industry**
+* **[National Flood Forum](https://nationalfloodforum.org.uk)** Charity providing advice and campaigning for improved flood protection.
+ 
+## More...
 * British Geological Survey
 * Centre for Ecology and Hydrology
-* Department for Environment Food and Rural Affairs (funds the Environment Agency)
 * Department for Infrastructure (Northern Ireland)
-* Environment Agency
 * Health and Safety Executive
 * Manx Utilities
 * Met Office
