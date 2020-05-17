@@ -36,5 +36,7 @@ Mapping products:
 
 [Aside: surely NaFRA is therefore more realistic than The Flood Map?!]
 
+"accuracy of these [RoFSW maps] ... are not yet suitable for a house by house assessment of risk"
+
 ## National Flood Forecasting Centre
 Collaboration between Environment Agency and Met Office.
