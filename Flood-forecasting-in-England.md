@@ -8,7 +8,7 @@ Also, [Risk of Flooding from Multiple Sources]()
 
 Hydraulic modelling done by JBA Consulting using JFlow+.
 
-## NaFRA 1, Paul Leinster, EA Chief Executive, 2009
+## NaFRA 1 Environment Agency 2009
 
 * 1-in-6 UK properties at risk of flooding
 * 2.4 million properties at RoFRS, of which 1 million also at RoFSW; 2.8 million properties at RoFSW only
@@ -29,6 +29,12 @@ More impact:
 Less impact:
 * Good forecasts and warnings; preparedness and emergency response
 * Property-level protection (resistance and resilience); help with recovery
+
+Mapping products:
+1. The Flood Map of natural floodplains, assumes no defence structures.  Used by local authorities and property owners.
+2. The National Flood Risk Assessment considers defence structures.  Used for policy and investment decisions, setting insurance premiums and excesses.
+
+[Aside: surely NaFRA is therefore more realistic than The Flood Map?!]
 
 ## National Flood Forecasting Centre
 Collaboration between Environment Agency and Met Office.
