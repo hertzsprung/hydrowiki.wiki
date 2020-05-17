@@ -38,3 +38,4 @@ Also potential discrepancies between DEM and river gauge elevation data (which m
 
 ## Data assimilation
 * Inverse identification of blockages
+* Adjust river gauge positioning based based on matching model and observations, accounting for errors in both
