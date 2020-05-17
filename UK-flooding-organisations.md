@@ -1,5 +1,6 @@
 * British Geological Survey
 * Centre for Ecology and Hydrology
+* Department for Environment Food and Rural Affairs (funds the Environment Agency)
 * Department for Infrastructure (Northern Ireland)
 * Environment Agency
 * Health and Safety Executive
