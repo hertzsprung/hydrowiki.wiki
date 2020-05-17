@@ -1,3 +1,4 @@
+From [NaFRA](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/292928/geho0609bqds-e-e.pdf):
 * **Department for Environment Food and Rural Affairs** (Defra) funds the Environment Agency
 * **Environment Agency** principal authority in England and Wales: forecasting, mapping, warnings, development advice, defence maintenance.  Manages grants for projects carried out by local authorities and internal drainage boards.
 * **Local authorities** focus on RoFSW, small watercourses, emergency planning, response, recovery.
