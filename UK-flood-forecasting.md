@@ -17,6 +17,7 @@ Flood risk categories: low (1-in-200), moderate (1-in-200 to 1-in-75), significa
 * Urban drainage capacity is largest modelling uncertainty (because data is sometimes unavailable)
 * 2m LIDAR DEM available for all urban areas > 3km^2 in England and Wales
 * Full SWE modelling permits more accurate velocity prediction [JS: more accurate than what? diffusive wave? evidence for this?]
+* OS MasterMap provides Manning's n, buildings and roads (lowered by 125mm standard kerb height)
 
 ## National Flood Forecasting Centre
 Collaboration between Environment Agency and Met Office.
