@@ -9,4 +9,7 @@
 
 # Impacts
 ## Property
-## Resistance and resilience
+### Resistance and resilience
+## Infrastructure
+### Utilities
+### Transport
