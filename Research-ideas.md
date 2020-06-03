@@ -16,6 +16,12 @@ Faster, bigger domain/higher resolution, more numerical accuracy not really need
 * Mixed FV1/DG2 [faster]
 * HPC-grade model: MPI/OpenMP/CUDA [faster/bigger domain]
 
+### Interactive modelling
+* Flood model with interactive GUI, user can edit model setup (e.g. modify DEM to add flood defences or culverts) and get realtime feedback
+* Want fast, coarse estimates, then progressively refine somehow
+* To make this fast, maybe parallel-in-time could help
+* Also JPEG-style frequency interlacing: can it be done with PDEs? could wavelets be relevant here?
+
 ## More physically realistic
 Argument whether or not this is useful, given lack of quality observations for validation, but can still serve a purpose as exploratory tool ([Hrachowitz and Clark 2017](https://doi.org/10.5194/hess-21-3953-2017))
 * OS MasterMap land use
