@@ -5,7 +5,4 @@
 
 ## What kind of interaction do users want?
 * Hydroconditioning and DEM editing
-  * Inherently iterative process
-  * obstruct is present but not desired, use cut lines, need to 'burn through' obstructions, like bridges, or culverts 
-  * obstruction is desired but absent, use dam lines
   * AI-assisted removal of DEM obstructions
