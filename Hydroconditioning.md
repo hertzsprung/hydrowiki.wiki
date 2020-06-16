@@ -16,3 +16,4 @@ Hydroconditioning is the process of modifying a DEM to remove obstructions, such
 * [YouTube video](https://www.youtube.com/watch?v=7YQRgVPdp8U)
 * [YouTube video series](https://www.youtube.com/watch?v=djt5ieJF8gE)
 * https://www.houstoneng.com/what-we-do/Technology/Hydro-Conditioning/
+* [John B Lindsay](https://scholar.google.com/citations?hl=en&user=VMtTWGYAAAAJ&view_op=list_works&sortby=pubdate)
