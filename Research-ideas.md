@@ -16,12 +16,10 @@ Faster, bigger domain/higher resolution, more numerical accuracy not really need
 * Mixed FV1/DG2 [faster]
 * HPC-grade model: MPI/OpenMP/CUDA [faster/bigger domain]
 
-### Interactive modelling
-* Flood model with interactive GUI, user can edit model setup (e.g. modify DEM to add flood defences or culverts) and get realtime feedback
+### [[Interactive flood modelling]]
 * Want fast, coarse estimates, then progressively refine somehow
 * To make this fast, maybe parallel-in-time could help
 * Mixed precision compute fits perfectly here, too
-* Interactive AI-assisted hydroconditioning would fit nicely as well 😃
 * Also JPEG-style frequency interlacing: can it be done with PDEs? could wavelets be relevant here?
 
 ## More physically realistic
