@@ -1,0 +1,1 @@
+Hydroconditioning is the process of modifying a DEM to remove obstructions, such as bridges, that are present but not desired, and to add obstructions, such as dams, that are desired but not present.
