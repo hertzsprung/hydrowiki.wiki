@@ -12,5 +12,4 @@
 * Mixed precision (appropriate choice of half/single/double precision); lower precision reduces storage, I/O, and compute time
 * Want fast, coarse estimates, then progressively refine somehow
 * To make this fast, maybe parallel-in-time could help
-* Mixed precision compute fits perfectly here, too
 * Also JPEG-style frequency interlacing: can it be done with PDEs? could wavelets be relevant here?
