@@ -18,6 +18,9 @@ Faster, bigger domain/higher resolution, more numerical accuracy not really need
 
 ### [[Interactive flood modelling]]
 
+## Richer analysis
+* Travel time: how long does it take for water to travel from A to B? this is a backward trajectory problem, but confluence/diffluence will make this more challenging.  But what are the use cases for this?  Pollution tracking?
+
 ## More physically realistic
 Argument whether or not this is useful, given lack of quality observations for validation, but can still serve a purpose as exploratory tool ([Hrachowitz and Clark 2017](https://doi.org/10.5194/hess-21-3953-2017))
 * OS MasterMap land use
