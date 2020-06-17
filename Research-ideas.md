@@ -17,10 +17,6 @@ Faster, bigger domain/higher resolution, more numerical accuracy not really need
 * HPC-grade model: MPI/OpenMP/CUDA [faster/bigger domain]
 
 ### [[Interactive flood modelling]]
-* Want fast, coarse estimates, then progressively refine somehow
-* To make this fast, maybe parallel-in-time could help
-* Mixed precision compute fits perfectly here, too
-* Also JPEG-style frequency interlacing: can it be done with PDEs? could wavelets be relevant here?
 
 ## More physically realistic
 Argument whether or not this is useful, given lack of quality observations for validation, but can still serve a purpose as exploratory tool ([Hrachowitz and Clark 2017](https://doi.org/10.5194/hess-21-3953-2017))
@@ -33,7 +29,7 @@ Argument whether or not this is useful, given lack of quality observations for v
   * Explicit rain-on-grid and evapotranspiration processes
 * Include more human influences: water abstraction, dam control, irrigation, sluice gates
 
-### Hydroconditioning
+### [[Hydroconditioning]]
 DEM blockage detection and removal: hydro-conditioning (could use ML techniques, or find thalweg, detect where watercourse gets interrupted by railway/roadway)
 User would still be in control: computer would just highlight potential problems and suggest fixes
 JBA's surface water forecast needed over 90,000 manual DEM corrections over two months! ([Blair et al., 2019](https://doi.org/10.1016/j.envsoft.2019.104521))
