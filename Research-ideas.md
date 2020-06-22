@@ -41,6 +41,9 @@ JBA's surface water forecast needed over 90,000 manual DEM corrections over two 
 Experience from Eden catchment tells me: gauge positions are often inaccurate (and overly precise), often positioned on river bank, or in a nearby car park!  This is something that should be adjusted automatically: move gauge point a little bit to get best match between model and observations.
 Also potential discrepancies between DEM and river gauge elevation data (which might use a different terrain elevation)
 
+## DG2
+* DG2 preserves sharper fronts, expected to produce larger (and perhaps more realistic) impulses in violent events such as dam breaks and tsunamis.  "Hydrodynamic loads on buildings in floods" [Cantelmo and Cuomo 2020](https://doi.org/10.1080/00221686.2020.1714759)
+
 ## Data assimilation
 * Inverse identification of blockages
 * Adjust river gauge positioning based based on matching model and observations, accounting for errors in both
