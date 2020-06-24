@@ -14,6 +14,7 @@ Applications to flood inundation modelling:
 * many models can run in all-double or all-single precision, I need to gather the citations for this
 * [Smith and Liang 2013](https://doi.org/10.1016/j.compfluid.2013.09.018) deal with single/double precision switching, big speed-up but they lost accuracy in Malpasset run
 * also check out Brodtkorb papers for any mention of precision (his PhD thesis reported mass balance errors, according to Smith and Liang 2013)
+* Flood Modeller webinar: "Konrad Adams: In certain situations, running models in single precision can lead to mass balance errors that would not occur when running a model at double precision. This is particularly the case when running models with large reservoirs, where a small increase in water level in reservoirs with very large surface areas can be missed when running your model in single precision. The model will see the appropriate changes in inflow or outflow but volume of the reservoir may not increase (as the volumetric increase in storage from a 0.001m rise in water levels is very small in comparison to the total volume in the reservoir). If you encounter this in your model then try running your model in double precision mode to see if this helps to resolve your mass balance errors."
 
 ## Why use reduced precision for flood inundation modelling?
 * friction and topography aren't known precisely, so use half/single precision
