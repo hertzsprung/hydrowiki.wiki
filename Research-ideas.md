@@ -11,7 +11,7 @@ Faster, bigger domain/higher resolution, more numerical accuracy not really need
 
 * Unified hydrodynamic modelling across catchments [bigger domain]
   * potentially relevant to surface water modelling ([Beven et al. 2015](https://doi.org/10.1007/s11430-014-5003-4))
-* [[Mixed precision]] [faster]
+* [[Reduced precision]] [faster]
 * Parallel-in-time [faster]
 * Mixed FV1/DG2 [faster]
 * HPC-grade model: MPI/OpenMP/CUDA [faster/bigger domain]
