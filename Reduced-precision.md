@@ -10,4 +10,4 @@ Applications to NWP:
 * Model is memory bound, reduced precision mean
 
 Applications to flood inundation modelling:
-* A fast two-dimensional floodplain inundation model, [Lamb et al., 2009](https://doi.org/10.1680/wama.2009.162.6.363)
+* A fast two-dimensional floodplain inundation model, [Lamb et al., 2009](https://doi.org/10.1680/wama.2009.162.6.363) mentions single precision, but not clear if it actually is single precision!
