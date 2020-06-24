@@ -12,3 +12,9 @@ Applications to NWP:
 Applications to flood inundation modelling:
 * A fast two-dimensional floodplain inundation model, [Lamb et al., 2009](https://doi.org/10.1680/wama.2009.162.6.363) mentions single precision, but not clear if it actually is single precision!
 * many models can run in all-double or all-single precision, I need to gather the citations for this
+* [Smith and Liang 2013](https://doi.org/10.1016/j.compfluid.2013.09.018) deal with single/double precision switching, big speed-up but they lost accuracy in Malpasset run
+* also check out Brodtkorb papers for any mention of precision (his PhD thesis reported mass balance errors, according to Smith and Liang 2013)
+
+## Why use reduced precision for flood inundation modelling?
+* friction and topography aren't known precisely, so use half/single precision
+* prognostic quantities also not known exactly, maybe could be stored at single precision
