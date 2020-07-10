@@ -13,3 +13,5 @@
 * Want fast, coarse estimates, then progressively refine somehow
 * To make this fast, maybe parallel-in-time could help
 * Also JPEG-style frequency interlacing: can it be done with PDEs? could wavelets be relevant here?
+
+Modern software packages—across computer-aided design, video game development, image and video editing—provide a real-time, interactive user interface, but current flood modelling methods are not yet fast enough to allow real-time interactivity.  I’ve thought of three work packages to develop mathematical and computational methods to bring interactive flood modelling a step closer to reality:
