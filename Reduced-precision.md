@@ -8,6 +8,7 @@ When model is memory bound, reducing precision has the following advantages:
 
 Applications to NWP:
 * Operational ENDgame uses Cray XC40 with 500 compute nodes each with 36 CPU cores ([Maynard and Walters, 2019](https://doi.org/10.1016/j.cpc.2019.07.002))
+* Machine learning-based optimisation of mixed precision treatment for MPDATA ([Rojek 2018](https://doi.org/10.1002/cpe.4644))
 
 Applications to flood inundation modelling:
 * A fast two-dimensional floodplain inundation model, [Lamb et al., 2009](https://doi.org/10.1680/wama.2009.162.6.363) mentions single precision, but not clear if it actually is single precision!
